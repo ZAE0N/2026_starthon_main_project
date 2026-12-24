@@ -59,6 +59,12 @@
 계약서 촬영 → 조건 2가지 답변 → 판정(6~8초) → 형광펜 그은 계약서 → 결과 → 말할 문장
 ```
 
+| 메인 | 촬영 전 질문 | 조항 상세 | 말할 문장 |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/app_home.png" width="200" alt="메인 화면"> | <img src="docs/screenshots/app_ask.png" width="200" alt="사업장 인원을 묻는 화면"> | <img src="docs/screenshots/app_clause.png" width="200" alt="시급 조항의 위법 소지와 근거 조문"> | <img src="docs/screenshots/app_script.png" width="200" alt="사장님에게 할 말 추천 화면"> |
+
+조항 상세와 말할 문장은 예시 데이터로 실행한 화면
+
 ### 가장 중요한 8개 항목 검사
 
 계약 형태 · 시급 · 수습 감액 · 근로시간 · 휴게시간 · 주휴수당 · 위약금 조항 · 명시 항목
@@ -134,6 +140,8 @@
 ---
 
 ## 구조
+
+<img src="docs/screenshots/architecture.png" width="480" alt="계약서 사진 1장이 판정 결과가 되기까지의 시스템 구성도">
 
 ```
 app/                    화면 11개 (expo-router)
