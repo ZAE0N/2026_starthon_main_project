@@ -141,7 +141,7 @@
 
 ## 구조
 
-<img src="docs/screenshots/architecture.png" width="480" alt="계약서 사진 1장이 판정 결과가 되기까지의 시스템 구성도">
+<img src="docs/screenshots/architecture.png" width="880" alt="휴대폰 앱, 서버, OpenAI API 사이의 흐름을 나타낸 시스템 구성도">
 
 ```
 app/                    화면 11개 (expo-router)
